@@ -1,28 +1,28 @@
 class Tymux < Formula
   desc "Terminal multiplexer daemon (tymuxd) and CLI (tymux)"
   homepage "https://github.com/tstapler/tymux"
-  version "1.17.7"
+  version "1.17.8"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/tstapler/tymux/releases/download/v1.17.7/tymux-aarch64-apple-darwin.tar.gz"
-      sha256 "d916037489eb22e036af7d4fcf538ed9a464e6365cbe0088806d1a8ae2042fb5"
+      url "https://github.com/tstapler/tymux/releases/download/v1.17.8/tymux-aarch64-apple-darwin.tar.gz"
+      sha256 "e8e3d73ffde7e9a02ab59a7f3fe315599c05deb93c62057dd77099d6237b9e80"
     end
     on_intel do
-      url "https://github.com/tstapler/tymux/releases/download/v1.17.7/tymux-x86_64-apple-darwin.tar.gz"
-      sha256 "8ee3c879fa3a2adb6d4e87ff7755bfbd2817787963069f77ea0eac4bc1bd7597"
+      url "https://github.com/tstapler/tymux/releases/download/v1.17.8/tymux-x86_64-apple-darwin.tar.gz"
+      sha256 "f65b0386dc355ccdcfc35b6738c3fd6c05d1e0cbe0145a29903c185df4fd70bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tstapler/tymux/releases/download/v1.17.7/tymux-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "278e612114c5d1a7465bfd529076acc04dadb5a4e4cb31ca180b6869a307fb42"
+      url "https://github.com/tstapler/tymux/releases/download/v1.17.8/tymux-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a3398a25fb36da12d1511e4eee16c63502621469e5ad5ec8d8df57065b265366"
     end
     on_intel do
-      url "https://github.com/tstapler/tymux/releases/download/v1.17.7/tymux-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9b5884b1577b37588919fe12f3eb5012dd8d869ec7b954e559db688576dc269f"
+      url "https://github.com/tstapler/tymux/releases/download/v1.17.8/tymux-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0bcb5e7b44b3f3d32a519677c557606725267c1dfe79e75a813514438fff8129"
     end
   end
 
