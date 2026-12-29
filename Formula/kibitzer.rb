@@ -1,25 +1,25 @@
 class Kibitzer < Formula
   desc "Advisory, diff-aware code/doc quality checks for AI agents, CI, and local dev"
   homepage "https://github.com/tstapler/kibitzer"
-  version "0.1.35"
+  version "0.1.36"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.35/kibitzer-aarch64-apple-darwin.tar.xz"
-      sha256 "76ea0ae3fa07a10bd080ac42bf337427d8c13fdfe63b96e8836081431a0934f0"
+      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.36/kibitzer-aarch64-apple-darwin.tar.xz"
+      sha256 "2154ab410cfc65ab210d48641f44645a06ea6183df142f7b7fc02707d5c5f1bd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.35/kibitzer-x86_64-apple-darwin.tar.xz"
-      sha256 "f50df0a4749a2b001676bc34039a886b9ce003505b4e3ea104ed504c4afdadad"
+      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.36/kibitzer-x86_64-apple-darwin.tar.xz"
+      sha256 "38df01e9269818afb8dd710017373c82c9235f69b6c7f542b5458a48cf8bda3c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.35/kibitzer-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "53c183235a1a877a8d15543e50604cbc131bfb9e9c856f519f1d28b2de771edb"
+      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.36/kibitzer-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d468c93d285f78dfa73f14a26a1627b1484a170ec1094ace5376218e2f6ef7bc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.35/kibitzer-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "35c4d57bde69e212c4f78b684a37b0ed64fc6526070a4727ec785ff3b7956cc5"
+      url "https://github.com/tstapler/kibitzer/releases/download/v0.1.36/kibitzer-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "72cec98676066d4f40fb44ed538d8337bdaa3f8f09f0a4af5c6dca10cc0af836"
     end
   end
   license "MIT"
